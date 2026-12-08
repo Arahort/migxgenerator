@@ -4,6 +4,8 @@
 
 A visual configuration builder for MIGX template variables. It adds a **MIGX Generator** button to the TV input options and helps configure fields and grid columns without writing JSON by hand. Russian and English interfaces are included.
 
+![MIGX field generator with the TV input type selector](https://raw.githubusercontent.com/Arahort/migxgenerator/master/docs/images/migx-generator.png)
+
 **[Download the 1.0.0-pl installation package](https://github.com/Arahort/migxgenerator/releases/download/v1.0.0/migxgenerator-1.0.0-pl.transport.zip)**
 
 Install the file ending in `.transport.zip` from [Releases](https://github.com/Arahort/migxgenerator/releases/latest). The package registers its namespace, plugin and MODX event bindings automatically.
