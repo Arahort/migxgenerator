@@ -6,6 +6,10 @@
 
 ![Генератор полей MIGX с выбором типа TV](https://raw.githubusercontent.com/Arahort/migxgenerator/master/docs/images/migx-generator.png)
 
+![Настроенные поля MIGX и сгенерированные примеры кода](https://raw.githubusercontent.com/Arahort/migxgenerator/master/docs/images/migx-generator-result.png)
+
+![JSON вкладок формы и колонок в настройках TV](https://raw.githubusercontent.com/Arahort/migxgenerator/master/docs/images/migx-tv-configuration.png)
+
 **[Скачать установочный пакет 1.0.0-pl](https://github.com/Arahort/migxgenerator/releases/download/v1.0.0/migxgenerator-1.0.0-pl.transport.zip)**
 
 Для установки нужен файл с окончанием `.transport.zip` из [Releases](https://github.com/Arahort/migxgenerator/releases/latest). Пакет сам создаёт namespace, плагин и подписки на события MODX.
