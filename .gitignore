@@ -1,0 +1,8 @@
+/dist/
+/_build/cache/
+/VALIDATION.json
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
